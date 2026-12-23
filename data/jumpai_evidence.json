@@ -1,0 +1,31 @@
+{
+  "ref_unique": 1,
+  "ref_text": "The first South Korean data challenge for drug discovery using human and mouse liver microsomal stability data",
+  "ref_with_doi": 0,
+  "ref_with_link": 0,
+  "doi_records_projects": {
+    "KAP240773": 44,
+    "KAP240027": 5,
+    "KAP240794": 2
+  },
+  "ms_화합물 ID_nonblank": 0,
+  "ms_DB type_nonblank": 0,
+  "ms_화합물 명_nonblank": 0,
+  "protocol_unique": 1,
+  "protocol_text": "The compound (final concentration of 2 μM) was incubated at 37 °C for 30 min. The reaction was terminated by the addition of ice-cold acetonitrile. The percentage of parent compound remaining after th",
+  "assay_names": {
+    "Mouse liver microsomal stability": 3981,
+    "Human liver microsomal stability": 3981
+  },
+  "sample": {
+    "Mouse liver microsomes": 3981,
+    "Human liver microsomes": 3981
+  },
+  "time_field_zero": 7962,
+  "conc_field_zero": 7962,
+  "stat_method_blank": 7962,
+  "value_min": 0.00269327,
+  "value_max": 135.3362928,
+  "over_100": 25,
+  "negative": 0
+}

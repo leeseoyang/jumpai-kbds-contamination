@@ -1,0 +1,13 @@
+{
+  "n_supp": 3981,
+  "n_kbds": 3981,
+  "codes_both": 3981,
+  "codes_kbds_only": 0,
+  "codes_supp_only": 0,
+  "inchikey_exact": 3981,
+  "inchikey_exact_pct": 100.0,
+  "skeleton_pct": 100.0,
+  "censored_measurements": 841,
+  "censored_compounds": 650,
+  "split_agreement_pct": 100.0
+}
